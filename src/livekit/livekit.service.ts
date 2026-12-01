@@ -17,7 +17,7 @@ export class LiveKitService {
 
     const roomName = `vibezzz_${roomId.toLowerCase()}`;
     const identity = `guest_${randomUUID()}`;
-    const safeName = displayName.trim().replace(/[<>\\r\\n]/g, '').slice(0, 40) || 'Guest';
+    const safeName = displayName.trim().replace(/[<>\r\n]/g, '').slice(0, 40) || 'Guest';
 
     const accessToken = new AccessToken(apiKey, apiSecret, {
       identity,
